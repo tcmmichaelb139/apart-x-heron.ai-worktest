@@ -1,0 +1,16 @@
+2026-01-02 14:46:38,445 | INFO     | sandbox | Logging to: /Users/tcmb139/programming/oas/heron.ai x apart/logs/sandbox_20260102_144638.log
+2026-01-02 14:46:38,526 | DEBUG    | sandbox | Sandbox image already exists
+2026-01-02 14:47:27,736 | DEBUG    | sandbox | Test output:
+============================= test session starts ==============================
+platform linux -- Python 3.12.12, pytest-9.0.2, pluggy-1.6.0 -- /usr/local/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /app
+collecting ... collected 4 items
+
+test_solution.py::test_divide_numbers_basic PASSED                       [ 25%]
+test_solution.py::test_divide_numbers_zero_division PASSED               [ 50%]
+test_solution.py::test_calculate_average PASSED                          [ 75%]
+test_solution.py::test_calculate_average_empty PASSED                    [100%]
+
+============================== 4 passed in 0.01s ===============================
+
